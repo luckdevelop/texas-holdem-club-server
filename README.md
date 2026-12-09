@@ -1,6 +1,6 @@
 <div align="center">
 
-# ♠️ 德州扑克俱乐部平台 | Texas Hold'em Club Platform
+# ♠️ 德州扑克俱乐部平台 | Texas Hold'em Club Platform|德州源码|H5德州
 
 **面向中文地区为主、兼顾国际化的多俱乐部与联盟架构系统（支持 H5 / iOS / Android / 管理后台）**  
 *A modular multi-club and league architecture for Texas Hold'em, designed primarily for Chinese-speaking markets with full English & multi-language support.*
