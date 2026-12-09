@@ -79,7 +79,9 @@
 ## 📸 产品界面展示 / UI Showcase
 
 <img width="994" height="1648" alt="001" src="https://github.com/user-attachments/assets/dcaebd7f-17cc-4293-a26e-2e106d1838f2" />
-<img width="984" height="1672" alt="55555" src="https://github.com/user-attachments/assets/2099b174-ebd5-4827-870f-7a969437a564" />
+
+<img width="976" height="1646" alt="55555" src="https://github.com/user-attachments/assets/5e17dbb0-82df-4245-ac3f-4380f1c6b605" />
+
 <img width="632" height="1068" alt="004" src="https://github.com/user-attachments/assets/af151831-6432-4df4-95ab-7e24ba004021" />
 <img width="621" height="1071" alt="006" src="https://github.com/user-attachments/assets/dcf7fdfd-aa7c-46bb-8515-afbccb2f48a9" />
 <img width="607" height="1068" alt="005" src="https://github.com/user-attachments/assets/84119379-7a28-4b19-8ebb-e5f59e503bf9" />
