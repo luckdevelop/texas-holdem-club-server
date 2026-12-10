@@ -1,0 +1,39 @@
+#include "GameRecordProto.tars"
+#include "/home/tarsproto/XGame/Comm/JFGame.tars"
+
+/***
+* 游戏记录系统接口
+*/
+module gamerecord
+{
+    interface GameRecordServant
+    {
+		//http请求处理接口
+		int doRequest(vector<byte> reqBuf, map<string, string> extraInfo, out vector<byte> rspBuf);
+
+		//tcp请求处理接口
+		int onRequest(long lUin, string sMsgPack, string sCurServrantAddr, JFGame::TClientParam stClientParam, JFGame::UserBaseInfoExt stUserBaseInfo);
+		//获取收藏牌局信息
+		int getCollectGame(CollectGameListReq req, out CollectGameListResp resp);
+		//收藏牌局
+		int reportCollectGame(CollectGame req);
+		//牌谱
+		int reportGameDetail(GameDetail req);
+		//牌局摘要
+		int reportGameBrief(GameBrief req);
+		//牛仔牌谱
+		int reportGameDetailCowBoy(GameDetailCowBoy req);
+		//牛仔个人统计
+		int reportGameRecordCowBoy(GameRecordCowBoy req);
+		//牛仔牌谱(庄家)
+		int reportGameDetailCowBoyBanker(GameDetailCowBoy req);
+		//牛仔庄家统计
+		int reportGameRecordCowBoyBanker(GameRecordCowBoyBanker req);
+		//大菠萝牌谱
+		int reportGameDetailPineApple(GameDetailPineApple req);
+		//大菠萝个人统计
+		int reportGameRecordPineApple(GameRecordPineApple req);
+		//获取玩家30天大牌数据
+		int getUserGameStat(long lUin, int iGameType,out string sData);
+    };
+}; 
